@@ -3,4 +3,6 @@ project(cpp_templates_stl_flexibility_efficiency)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(cpp_templates_stl_flexibility_efficiency main.cpp)
+add_executable(template_swap_demo template_swap_demo.cpp)
+add_executable(string_manipulation string_manipulation.cpp)
+add_executable(vector_statistics vector_statistics.cpp)
