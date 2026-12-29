@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.1)
+cmake_minimum_required(VERSION 3.16)
 project(cpp_templates_stl_flexibility_efficiency)
 
 set(CMAKE_CXX_STANDARD 20)

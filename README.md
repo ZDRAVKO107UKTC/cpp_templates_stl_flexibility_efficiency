@@ -25,7 +25,7 @@ An example of dynamic arrays and data processing.
 
 ### Prerequisites
 - A C++20 compatible compiler (e.g., GCC 10+, Clang 10+, or MSVC 19.29+).
-- CMake 4.1 or higher.
+- CMake 3.16 or higher.
 
 ### Building the Project
 1. Open the project in **CLion** or your favorite IDE.
